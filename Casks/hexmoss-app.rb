@@ -1,6 +1,6 @@
 cask "hexmoss-app" do
-  version "__VERSION__"
-  sha256 "__SHA256__"
+  version "0.8.0"
+  sha256 "79c023543f6467c8a34f9ed509294e444eb38f2b3be03483c5976da230bcf0c9"
 
   url "https://github.com/1vk3y/hexmoss/releases/download/v#{version}/Hexmoss-#{version}-universal.dmg"
   name "Hexmoss"

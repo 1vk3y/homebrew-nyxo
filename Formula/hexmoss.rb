@@ -3,12 +3,12 @@
 class Hexmoss < Formula
   desc "AI-era cyberpunk-naturalist digital creature atlas & terminal companion CLI"
   homepage "https://github.com/1vk3y/hexmoss"
-  version "__VERSION__"
+  version "0.8.0"
   license "AGPL-3.0-only"
 
   on_macos do
-    url "https://github.com/1vk3y/hexmoss/releases/download/v__VERSION__/hexmoss___VERSION___darwin_universal.tar.gz"
-    sha256 "__SHA256__"
+    url "https://github.com/1vk3y/hexmoss/releases/download/v0.8.0/hexmoss_0.8.0_darwin_universal.tar.gz"
+    sha256 "622140878fbac159660a26fc8e655629ec7c5248fcb96bd9af5c5f48da08de20"
   end
 
   def install
