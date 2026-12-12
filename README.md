@@ -1,15 +1,11 @@
-# Homebrew Tap for Nyxo (/ˈnɪk.soʊ/)
+# Homebrew Tap for Hexmoss (`/ˈhɛks.mɔs/`)
 
-Official Homebrew Tap for **[1vk3y/nyxo](https://github.com/1vk3y/nyxo)** — AI-era cyberpunk-naturalist digital creature atlas & split-free macOS terminal companion.
-
-## Install
+Official Homebrew Tap for [1vk3y/hexmoss](https://github.com/1vk3y/hexmoss).
 
 ```bash
-# Recommended: Native macOS Nyxo.app + `nyxo` CLI (automatically installs formula dependency)
-brew install --cask 1vk3y/nyxo/nyxo-app
+# Install CLI
+brew install 1vk3y/hexmoss/hexmoss
 
-# Or CLI only (headless / tmux watch without desktop overlay)
-brew install 1vk3y/nyxo/nyxo
+# Install native macOS desktop companion (Universal2, notarized DMG)
+brew install --cask 1vk3y/hexmoss/hexmoss-app
 ```
-
-> Formula & Cask versions and SHA-256 checksums are automatically updated by GitHub Actions on every tagged release of `1vk3y/nyxo`.
