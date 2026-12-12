@@ -3,12 +3,12 @@
 class Nyxo < Formula
   desc "AI-era cyberpunk-naturalist digital creature atlas & terminal companion CLI"
   homepage "https://github.com/1vk3y/nyxo"
-  version "__VERSION__"
+  version "0.8.0"
   license "AGPL-3.0-only"
 
   on_macos do
-    url "https://github.com/1vk3y/nyxo/releases/download/v__VERSION__/nyxo___VERSION___darwin_universal.tar.gz"
-    sha256 "__SHA256__"
+    url "https://github.com/1vk3y/nyxo/releases/download/v0.8.0/nyxo_0.8.0_darwin_universal.tar.gz"
+    sha256 "e93d546bc6e98a88eb70a1a834d70d7027415b1d24eb4c2a9c343a51bd063605"
   end
 
   def install

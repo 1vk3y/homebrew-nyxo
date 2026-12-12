@@ -1,6 +1,6 @@
 cask "nyxo-app" do
-  version "__VERSION__"
-  sha256 "__SHA256__"
+  version "0.8.0"
+  sha256 "5eac8ad4b6b2b7549778a5babc437961932380b0ada3ad709fe48764be178c33"
 
   url "https://github.com/1vk3y/nyxo/releases/download/v#{version}/Nyxo-#{version}-universal.dmg"
   name "Nyxo"
