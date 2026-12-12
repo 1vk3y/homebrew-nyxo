@@ -1,4 +1,4 @@
-# Homebrew Tap for Nyxo (霓索)
+# Homebrew Tap for Nyxo (/ˈnɪk.soʊ/)
 
 Official Homebrew Tap for **[1vk3y/nyxo](https://github.com/1vk3y/nyxo)** — AI-era cyberpunk-naturalist digital creature atlas & split-free macOS terminal companion.
 
